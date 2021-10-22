@@ -6,7 +6,7 @@ Moderator: Lambert Heller, TIB; Organiser: Simon Worthington, TIB
 
 Duration: three hours
 
-A workshop to examine the new types of books being made new workflows: single source, computational, and collabortive: the technologies, levels of digitization, collaborative working practice, the motivations, current challenges, and learning from book history.
+A workshop to examine the new types of books being made and their workflows &mdash; single source, computational, and collabortive: the technologies, levels of digitization, collaborative working practice, the motivations, current challenges, and learning from book history.
 
 The workshop would bring together different perspective: technology platforms, book series publishers, and historians.
 
