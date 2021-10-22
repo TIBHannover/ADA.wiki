@@ -16,4 +16,4 @@ The workshop would bring together different perspective: technology platforms, b
 
 The output of the workshop would be a mapping of issues for publishers wanting to make use of the new workflows. This mapping would then feed into later 'book dashes' for a guide to me published by the GenR the open science communities platform. 
 
-Ideas for example contributions: ADA pipeline, Jupyter Books, Single Source Publishgin Community, Historian - Markus Krajewski, Curator Early Illustrated Books - Graham Larkin, Verum Factum book series - Max Planck Institute for the History of Science and Ca' Foscari University. 
+Ideas for example contributions: ADA pipeline, Jupyter Books, Single Source Publishing Community, Historian - Markus Krajewski, Curator Early Illustrated Books - Graham Larkin, Verum Factum book series - Max Planck Institute for the History of Science and Ca' Foscari University. 
