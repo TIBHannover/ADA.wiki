@@ -1,6 +1,6 @@
-Next Generation Books: Mapping workflows and tool sets
+# Next Generation Books: Mapping workflows and tool sets
 
-Workshop: Presentation workshop, ideation, workflow mapping 
+## Workshop: Presentation workshop, ideation, workflow mapping 
 
 Organised by: Lambert Heller (Moderator) and Simon Worthington, TIB
 
