@@ -1,4 +1,4 @@
-## Workshop - Next Generation Books: Mapping workflows
+## Workshop - Next Generation Books: Mapping workflows and available tool sets
 
 Format: Presentation workshop, ideation, workflow mapping, and discussion
 
