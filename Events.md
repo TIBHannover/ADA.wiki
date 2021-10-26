@@ -10,7 +10,7 @@ Duration: Three hours
 
 A workshop to examine the new types of books being made and their workflows &mdash; single source, computational, and collabortive: the technologies, levels of digitization, collaborative working practice, the motivations, current challenges, and learning from book history.
 
-The workshop would bring together different perspective: collection management and curation, technology platforms, and book series publishers.
+The workshop would bring together different perspective: collection management and curation, technology platforms, and book series publishers. A series of presentations will be made by 'work-in-progress' productions.
 
 The output of the workshop would be a mapping of workflow and tools issues for archives, collections, and scholars. This mapping would then feed into later 'book dashes' for a guide of 'workflows and tools' to be published by the GenR the open science communities platform. 
 
