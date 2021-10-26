@@ -1,10 +1,12 @@
-## Workshop - Making Next Generation Books
+## Workshop - Next Generation Books: Mapping workflows
 
-Format: Presentation workshop and discussion
+Format: Presentation workshop, ideation, workflow mapping, and discussion
 
-Moderator: Lambert Heller, TIB; Organiser: Simon Worthington, TIB
+Organised by: Lambert Heller (Moderator) and Simon Worthington, TIB
 
-Duration: three hours
+Target audience: Archives and collection wanting to curate and publish; 
+
+Duration: Three hours
 
 A workshop to examine the new types of books being made and their workflows &mdash; single source, computational, and collabortive: the technologies, levels of digitization, collaborative working practice, the motivations, current challenges, and learning from book history.
 
