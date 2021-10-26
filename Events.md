@@ -21,4 +21,4 @@ Workflows would be grouped in two types:
 * Collection curation and presentation - such as annotated rich media collections.
 * Book series - where scholars are authoring related to collections.
 
-Contributions: ADA Pipeline and XSketchbook, TIB; COPIM; Single Source Publishing Community; Curator of Early Illustrated Books - Graham Larkin; [Verum Factum](https://www.unive.it/pag/35136/) book series - Max Planck Institute for the History of Science (Berlin) and Ca' Foscari University (Venice). 
+Contributions: ADA Pipeline and XSketchbook, TIB; COPIM; Single Source Publishing Community; Curator of Early Illustrated Books - Graham Larkin; [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck Institute for the History of Science (Berlin) and Ca' Foscari University (Venice). 
