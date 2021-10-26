@@ -1,8 +1,8 @@
-# Next Generation Books: Mapping workflows and tool sets
+# Next Generation Books: Mapping workflows & tools
 
 ## Presentation workshop, ideation, and workflow mapping 
 
-Organised by: Lambert Heller (Moderator) and Simon Worthington, TIB
+Organised by: Lambert Heller (Moderator) and Simon Worthington, Technische Informationsbibliothek (Hannover)
 
 Topics: Archives and collection publishing as Open Access; LOD, Semantics, and Open Science practices, and; collaborative authoring and co-creation.
 
