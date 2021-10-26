@@ -4,7 +4,7 @@ Format: Presentation workshop, ideation, workflow mapping, and discussion
 
 Organised by: Lambert Heller (Moderator) and Simon Worthington, TIB
 
-Target audience: Archives and collection wanting to curate and publish; 
+Target audience: Archives and collection wanting to curate and publish; those interested in bringing LOD, Semantics and Open Science practice into publishing; those interested in collaborative authoring and co-creation in publishing.
 
 Duration: Three hours
 
