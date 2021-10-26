@@ -18,7 +18,9 @@ A MiroBoard will be used collaborativly map
 
 Workflows would be grouped in two types:
 
-* Collection curation and presentation - such as annotated rich media collections.
+* Collection curation and presentation - using complex digital objects - PIDs, LOD, or IIF, etc.; modern computational infrastructures; and Open Access IPR frameworks 
 * Book series - where scholars are authoring related to collections.
+
+Note: only to include once confirmed (below)
 
 Contributions: ADA Pipeline and XSketchbook, TIB; COPIM; Single Source Publishing Community; Curator of Early Illustrated Books - Graham Larkin; [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck Institute for the History of Science (Berlin) and Ca' Foscari University (Venice). 
