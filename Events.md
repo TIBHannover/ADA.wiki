@@ -4,7 +4,7 @@
 
 Organised by: Lambert Heller (Moderator) and Simon Worthington, TIB
 
-Topics: Archives and collection publishing as Open Access; LOD, Semantics, and Open Science practices; collaborative authoring and co-creation.
+Topics: Archives and collection publishing as Open Access; LOD, Semantics, and Open Science practices, and; collaborative authoring and co-creation.
 
 Duration: Three hours
 
@@ -14,7 +14,7 @@ The workshop would bring together different perspective: collection management a
 
 The output of the workshop would be a mapping of workflow and tools issues for archives, collections, and scholars. This mapping would then feed into later 'book dashes' for a guide of 'workflows and tools' to be published by the GenR the open science communities platform. 
 
-A MiroBoard will be used collaborativly map
+A [Miro Board](https://miro.com/) will be used collaborativly map the different workflows, to show key stages and related tool set options.
 
 Workflows would be grouped in two types:
 
