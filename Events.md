@@ -6,7 +6,7 @@ Organised by: Lambert Heller (Moderator) and Simon Worthington, Technische Infor
 
 Topics: Archives and collection publishing as Open Access; LOD, Semantics, and Open Science practices, and; collaborative authoring and co-creation.
 
-Duration: Three hours
+Duration: Three hours, Wednesday, 17.11. – HANDS-ON-DAY - Workshops 3-6 pm
 
 A workshop to examine the new types of books being made and their workflows &mdash; single source, computational, and collabortive: the technologies, levels of digitization, collaborative working practice, the motivations, current challenges, and learning from book history.
 
