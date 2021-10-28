@@ -12,7 +12,7 @@ and open science practices; collaborative authoring and co-creation.
 **Duration**: Three hours, 17 Nov. 2021, 3-5pm CET
 
 **Registration**:
-[](https://t1p.de/registration-next-generation-bookshttps://t1p.de/registration-next-generation-books)
+[https://t1p.de/registration-next-generation-books](https://t1p.de/registration-next-generation-bookshttps://t1p.de/registration-next-generation-books)
 
 A workshop to examine new types of books being made on, for example, art or
 architecture and their workflows — single source, computational, and
