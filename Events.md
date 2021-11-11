@@ -60,11 +60,24 @@ Workflows would be grouped in two types:
 -   [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
     Institute for the History of Science (Berlin) and Ca' Foscari University
     (Venice).
+    - **Bio:** 
+    - **Presentation:** 
 
 -   [Graham Larkin](https://grahamlarkin.com/) - Curator of Early Illustrated
     Books, USA.
+    - **Bio:** 
+    - **Presentation:** 
 
 -   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
     Infrastructures for Monographs) - UK, International.
+    - **Bio:** 
+    - **Presentation:** 
 
 ## Schedule
+
+17 Nov. 2021, 3-5pm CET
+
+* 3.00 pm - Session introduction
+* 3.10 pm - Introduction by workshop attendies (depending on numbers)
+* 3.20 pm - Short presentations 10 minutes each
+* 4
