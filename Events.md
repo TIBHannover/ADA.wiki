@@ -50,3 +50,21 @@ Workflows would be grouped in two types:
     frameworks
 
 -   Book series - where scholars are authoring related to collections.
+
+## Speakers and presentation summaries
+
+-   Simon Worthington, TIB. NFDi4Culture, Task Area 4: TA4 Data Publication and Data Availability. [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
+    - **Bio:** Simon Worthington is a book liberationist. He is a member of the Open Science Lab at TIB, where he is a researcher in next generation book publishing. He builds open-source pipelines for single source rapid publishing and standards application. He studied Fine Art at the Slade School, UCL and CalArts, USA. He is the editor of _Generation Research_, an open science blog, as well as a member of the board of directors for FORCE11.
+    - **Presentation:** ADA Semantic Publishing Pipeline - A presentation of the '[ADA Pipeline](https://github.com/TIBHannover/ADA)' an open-source multi-format book production pipeline and its application during the pandemic to produce 'public health' training materials with health professionals, as books and MOOCs. Over 100 healthcare professionals took part in book sprints to work on 11 book productions. Read more here in this [blogpost](https://blogs.tib.eu/wp/tib/2020/04/09/accelerating-open-health-training-against-covid-19/) (April 2020).
+
+-   [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
+    Institute for the History of Science (Berlin) and Ca' Foscari University
+    (Venice).
+
+-   [Graham Larkin](https://grahamlarkin.com/) - Curator of Early Illustrated
+    Books, USA.
+
+-   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
+    Infrastructures for Monographs) - UK, International.
+
+## Schedule
