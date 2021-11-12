@@ -55,11 +55,17 @@ Workflows would be grouped in two types:
 
 ### Lambert Heller - Moderator
 
+**Bio:** @Lambo Lambert Heller is head of the Open Science Lab at TIB, the Leibniz Information Centre for Science and Technology, in Hannover. The Open Science Lab was founded in 2013 with Ina Blümel. 
+
+> 'The digital opening of science and culture depends on the continuous development of new tools and methods. The binding and open collaboration along real use cases with communities in science, culture and their infrastructures are crucial for us to transfer new methods and tools into practice.'
+
+> Mission - TIB Open Science Lab
+
 ### Simon Worthington, TIB. NFDi4Culture
 
 Task Area 4: TA4 Data Publication and Data Availability. [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
 
-**Bio:** Simon Worthington is a book liberationist. He is a member of the Open Science Lab at TIB, where he is a researcher in next generation book publishing. He builds open-source pipelines for single source rapid publishing and standards application. He studied Fine Art at the Slade School, UCL and CalArts, USA. He is the editor of _Generation Research_, an open science blog, as well as a member of the board of directors for FORCE11.
+**Bio:** @mrchristian99 Simon Worthington is a book liberationist. He is a member of the Open Science Lab at TIB, where he is a researcher in next generation book publishing. He builds open-source pipelines for single source rapid publishing and standards application. He studied Fine Art at the Slade School, UCL and CalArts, USA. He is the editor of _Generation Research_, an open science blog, as well as a member of the board of directors for FORCE11.
 
 **Presentation:** ADA Semantic Publishing Pipeline - A presentation of the '[ADA Pipeline](https://github.com/TIBHannover/ADA)' an open-source multi-format book production pipeline and its application during the pandemic to produce 'public health' training materials with health professionals, as books and MOOCs. Over 100 healthcare professionals took part in book sprints to work on 11 book productions. Read more here in this [blogpost](https://blogs.tib.eu/wp/tib/2020/04/09/accelerating-open-health-training-against-covid-19/) (April 2020).
 
