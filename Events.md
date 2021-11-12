@@ -12,7 +12,7 @@ and open science practices; collaborative authoring and co-creation.
 **Duration**: Three hours, 17 Nov. 2021, 3-6pm CET
 
 **Registration**:
-[https://t1p.de/registration-next-generation-books](https://t1p.de/registration-next-generation-bookshttps://t1p.de/registration-next-generation-books)
+[https://t1p.de/registration-next-generation-books](https://t1p.de/registration-next-generation-books)
 
 A workshop to examine new types of books being made on, for example, art or
 architecture and their workflows — single source, computational, and
@@ -33,7 +33,7 @@ presentations will be made about 'work-in-progress' productions, including:
 -   [Graham Larkin](https://grahamlarkin.com/) Curator of Early Illustrated
     Books, USA - Design for a digital interface optimized for the viewing of print albums, including extra-illustrated books.
 
--   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
+-   [Tobias Steiner](https://flavoursofopen.science/), Project Manager @ [COPIM](https://copim.ac.uk/) (Community-led Open Publication
     Infrastructures for Monographs) - UK, International.
 
 The output of the workshop would be a mapping of workflow and tools issues for
@@ -99,13 +99,14 @@ Custom assemblages into codices of prints and/or drawings — be they early mode
 
 Such compilations fell out of fashion more than a century ago, and most of the great print albums have been disassembled. But enough examples survive to give us a first-hand experience of this tradition. Modern cataloging systems effectively have no place for such works-within-works, which are consequently undervalued and little understood. 
 
-### COPIM, Speaker - to be confirmed
+### Tobias Steiner, COPIM
 
 [COPIM](https://copim.ac.uk/) (Community-led Open Publication Infrastructures for Monographs) - UK, International.
 
 **Bio:** Speaker - to be confirmed
 
-**Presentation:** COPIM is an international project funded by Research England and Arcadia Fund. Following the principle of 'Scaling Small', the project aims to build not-for-profit community-owned, open infrastructures to enable open access book publishing to prosper. COPIM has been named as a Supporting Action in UKRI's 2020 Open Access Review Consultation. COPIM has produced a number of reports on a variety of aspects of the Open Access publishing lifecycle as is well place to comment on workflows and the state-of-the-art across the diverse humanities sector. See: https://copim.pubpub.org/ 
+**Presentation:** COPIM is an international project funded by the Research England Development ([RED](https://re.ukri.org/funding/our-funds-overview/research-england-development-red-fund/)) Fund, and the [Arcadia Fund](https://www.arcadiafund.org.uk/promoting-open-access). Following the principle of 'Scaling Small', the project aims to build not-for-profit community-owned, open infrastructures to enable open access book publishing to prosper. For more, see: https://copim.pubpub.org/
+The presentation will provide a brief overview of the COPIM project & consortium, with a particular focus on the project's Work Packages 5, 6, and 7. Under the name of **[Thoth](https://thoth.pub)**, WP 5 is developing an Open Metadata and Dissemination System for Open Access books that implements truly open (CC0-licensed) and FAIR book metadata. **WP 6** works to explore and showcase existing open source platforms, tools, and workflows for experimental book publishing in the Humanities and Social Sciences. The WP is running experimental pilot cases with OA publishers (see the [WP's blog posts](https://copim.pubpub.org/work-package-6) for more details) to map out and document their publishing workflows, and has recently published two major Research and Scoping Reports on [Exploring Experimental Publishing](https://doi.org/10.21428/785a6451.933fa904), and [Strategies for Publishers and Authors to promote and foster interactions, remix and reuse with OA books](https://doi.org/10.21428/785a6451.2d6f4263). And **WP7** is looking into issues of archiving and preservation of OA books, and seeks to develop technical methods for effectively archiving complex digital research publications, while also compiling recommendations for best practice around legal and copyright issues that complicate effective archiving such complex digital research publications.
 
 ## Schedule
 
