@@ -24,13 +24,13 @@ The workshop brings together different perspectives: collection management and
 curation, technology platforms, and book series publishers. A series of short
 presentations will be made about 'work-in-progress' productions, including:
 
--   [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
+-    Simon Worthington - [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
 
--   [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
+-   Sascha Freyberg - [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
     Institute for the History of Science (Berlin) and Ca' Foscari University
     (Venice).
 
--   [Graham Larkin](https://grahamlarkin.com/) - Curator of Early Illustrated
+-   [Graham Larkin] - (https://grahamlarkin.com/) - Curator of Early Illustrated
     Books, USA.
 
 -   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
@@ -53,39 +53,53 @@ Workflows would be grouped in two types:
 
 ## Speakers and presentation summaries
 
--   Simon Worthington, TIB. NFDi4Culture, Task Area 4: TA4 Data Publication and Data Availability. [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
-    - **Bio:** Simon Worthington is a book liberationist. He is a member of the Open Science Lab at TIB, where he is a researcher in next generation book publishing. He builds open-source pipelines for single source rapid publishing and standards application. He studied Fine Art at the Slade School, UCL and CalArts, USA. He is the editor of _Generation Research_, an open science blog, as well as a member of the board of directors for FORCE11.
-    - **Presentation:** ADA Semantic Publishing Pipeline - A presentation of the '[ADA Pipeline](https://github.com/TIBHannover/ADA)' an open-source multi-format book production pipeline and its application during the pandemic to produce 'public health' training materials with health professionals, as books and MOOCs. Over 100 healthcare professionals took part in book sprints to work on 11 book productions. Read more here in this [blogpost](https://blogs.tib.eu/wp/tib/2020/04/09/accelerating-open-health-training-against-covid-19/) (April 2020).
+### Lambert Heller - Moderator
 
--   [Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
+### Simon Worthington, TIB. NFDi4Culture
+
+Task Area 4: TA4 Data Publication and Data Availability. [ADA Semantic Publishing Pipeline](https://github.com/TIBHannover/ADA) (TIB) - Single source publishing for multi-format outputs.
+
+**Bio:** Simon Worthington is a book liberationist. He is a member of the Open Science Lab at TIB, where he is a researcher in next generation book publishing. He builds open-source pipelines for single source rapid publishing and standards application. He studied Fine Art at the Slade School, UCL and CalArts, USA. He is the editor of _Generation Research_, an open science blog, as well as a member of the board of directors for FORCE11.
+
+**Presentation:** ADA Semantic Publishing Pipeline - A presentation of the '[ADA Pipeline](https://github.com/TIBHannover/ADA)' an open-source multi-format book production pipeline and its application during the pandemic to produce 'public health' training materials with health professionals, as books and MOOCs. Over 100 healthcare professionals took part in book sprints to work on 11 book productions. Read more here in this [blogpost](https://blogs.tib.eu/wp/tib/2020/04/09/accelerating-open-health-training-against-covid-19/) (April 2020).
+
+### Sascha Freyberg, Max Planck Institute of the History of Science in Berlin
+
+[Verum factum](https://www.unive.it/pag/35136/) book series - Max Planck
     Institute for the History of Science (Berlin) and Ca' Foscari University
     (Venice).
-    - **Bio:** Doctoral candidate at Ruprecht-Karls University Heidelberg Research Fellow at Ca' Foscari Università Venezia in the ERC-project Early Modern Cosmology Editorial Manager for Verum Factum: Studies and Sources on Political Epistemology (EOA book series). 
-    - **Presentation:** Verum factum: Studies and Sources on Political Epistemology - a book series. This series is dedicated to the investigation how the different dimensions of knowledge relate to the political. This concerns the motivating as well as delimiting, its informing as well as corrupting consequences. It should bring into focus the collective and oriented character (telos) of knowledge production and science. The title quotes [Giambattista Vico’s](https://plato.stanford.edu/entries/vico/) famous principle to emphasize the activity (praxis) from which knowledge emerges. 
 
-    Formats and Open Access Policy
+**Bio:** Sascha Freyberg. Doctoral candidate at Ruprecht-Karls University Heidelberg Research Fellow at Ca' Foscari Università Venezia in the ERC-project Early Modern Cosmology Editorial Manager for Verum Factum: Studies and Sources on Political Epistemology (EOA book series). 
 
-    The series is open to format and genre diversity. It acknowledges different means and ways of inquiry and is open to monographs, collective volumes, republications, translations, dissertations, research reports, essays, pamphlets and even documentaries.
+**Presentation:** Verum factum: Studies and Sources on Political Epistemology - a book series. This series is dedicated to the investigation how the different dimensions of knowledge relate to the political. This concerns the motivating as well as delimiting, its informing as well as corrupting consequences. It should bring into focus the collective and oriented character (telos) of knowledge production and science. The title quotes [Giambattista Vico’s](https://plato.stanford.edu/entries/vico/) famous principle to emphasize the activity (praxis) from which knowledge emerges. 
 
-    New formats and digital experimentation are welcome, as well as new ways of presenting the circulation of sources. The series will mainly publish in English, Italian and German, but is open to other languages if editorial arrangements can be made. It explicitly wants to encourage translation projects. All texts in this series will be available in a real open-access format (‘gold’). At the same time high quality standards in the reviewing and editorial processes are pursued.
+#### Formats and Open Access Policy
 
-    The series is supported by the Edition Open Access (EOA) of the Max Planck Institute of the History of Science in Berlin.
+The series is open to format and genre diversity. It acknowledges different means and ways of inquiry and is open to monographs, collective volumes, republications, translations, dissertations, research reports, essays, pamphlets and even documentaries.
 
--   [Graham Larkin](https://grahamlarkin.com/) - Curator of Early Illustrated
-    Books, USA.
-    - **Bio:** Graham Larkin completed his Harvard doctoral dissertation — [The Elusive Ouevre of Jacques Callot](https://www.worldcat.org/title/elusive-oeuvre-of-jacques-callot-a-thesis/oclc/80562777&referer=brief_results) — a study of the origins of the catalogue raisonné in 17th and 18th century Europe. He was curator of European and American Art at the National Gallery of Canada (Ottawa) from 2005 to 2011. Graham's activities cover aquasitions, exhibition design, teaching, digital humanities and more. 
-    - **Presentation:** Design for a digital interface optimized for the viewing of print albums, including extra-illustrated books. 
+New formats and digital experimentation are welcome, as well as new ways of presenting the circulation of sources. The series will mainly publish in English, Italian and German, but is open to other languages if editorial arrangements can be made. It explicitly wants to encourage translation projects. All texts in this series will be available in a real open-access format (‘gold’). At the same time high quality standards in the reviewing and editorial processes are pursued.
 
-**Print albums then and now**
+The series is supported by the Edition Open Access (EOA) of the Max Planck Institute of the History of Science in Berlin.
+
+### Graham Larkin, Curator of Early Illustrated Books, USA
+
+**Bio:** Graham Larkin completed his Harvard doctoral dissertation — [The Elusive Ouevre of Jacques Callot](https://www.worldcat.org/title/elusive-oeuvre-of-jacques-callot-a-thesis/oclc/80562777&referer=brief_results) — a study of the origins of the catalogue raisonné in 17th and 18th century Europe. He was curator of European and American Art at the National Gallery of Canada (Ottawa) from 2005 to 2011. Graham's activities cover aquasitions, exhibition design, teaching, digital humanities and more. 
+
+**Presentation:** Design for a digital interface optimized for the viewing of print albums, including extra-illustrated books. 
+
+#### Print albums then and now
 
 Custom assemblages into codices of prints and/or drawings — be they early modern albums gathering the works of graphic masters, or extra-illustrated (grangerized) compilations piecing together countless thousands of mutually-illuminating images and texts — were once a common means of collecting and understanding works on paper. From the mid-17th through the late-19th century in Europe and beyond, albums were the best means of preserving and accessing ambitious print collections, and the discerning mise-en-oeuvre and mise-en-page constituted an eminently sociable display of learning, taste and wit.
 
 Such compilations fell out of fashion more than a century ago, and most of the great print albums have been disassembled. But enough examples survive to give us a first-hand experience of this tradition. Modern cataloging systems effectively have no place for such works-within-works, which are consequently undervalued and little understood. 
 
--   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
-    Infrastructures for Monographs) - UK, International.
-    - **Bio:** Speaker - to be confirmed
-    - **Presentation:** COPIM is an international project funded by Research England and Arcadia Fund. Following the principle of 'Scaling Small', the project aims to build not-for-profit community-owned, open infrastructures to enable open access book publishing to prosper. COPIM has been named as a Supporting Action in UKRI's 2020 Open Access Review Consultation. COPIM has produced a number of reports on a variety of aspects of the Open Access publishing lifecycle as is well place to comment on workflows and the state-of-the-art across the diverse humanities sector. See: https://copim.pubpub.org/ 
+### COPIM, Speaker - to be confirmed
+
+[COPIM](https://copim.ac.uk/) (Community-led Open Publication Infrastructures for Monographs) - UK, International.
+
+**Bio:** Speaker - to be confirmed
+
+**Presentation:** COPIM is an international project funded by Research England and Arcadia Fund. Following the principle of 'Scaling Small', the project aims to build not-for-profit community-owned, open infrastructures to enable open access book publishing to prosper. COPIM has been named as a Supporting Action in UKRI's 2020 Open Access Review Consultation. COPIM has produced a number of reports on a variety of aspects of the Open Access publishing lifecycle as is well place to comment on workflows and the state-of-the-art across the diverse humanities sector. See: https://copim.pubpub.org/ 
 
 ## Schedule
 
