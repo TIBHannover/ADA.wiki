@@ -30,8 +30,8 @@ presentations will be made about 'work-in-progress' productions, including:
     Institute for the History of Science (Berlin) and Ca' Foscari University
     (Venice).
 
--   [Graham Larkin](https://grahamlarkin.com/) - Curator of Early Illustrated
-    Books, USA.
+-   [Graham Larkin](https://grahamlarkin.com/) Curator of Early Illustrated
+    Books, USA - Design for a digital interface optimized for the viewing of print albums, including extra-illustrated books.
 
 -   [COPIM](https://copim.ac.uk/) (Community-led Open Publication
     Infrastructures for Monographs) - UK, International.
