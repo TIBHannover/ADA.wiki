@@ -9,7 +9,7 @@ Presentation workshop, ideation, and workflow mapping
 **Topics**: Archives and collection publishing as open access; Linked Open Data,
 and open science practices; collaborative authoring and co-creation.
 
-**Duration**: Three hours, 17 Nov. 2021, 3-5pm CET
+**Duration**: Three hours, 17 Nov. 2021, 3-6pm CET
 
 **Registration**:
 [https://t1p.de/registration-next-generation-books](https://t1p.de/registration-next-generation-bookshttps://t1p.de/registration-next-generation-books)
