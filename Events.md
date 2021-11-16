@@ -110,7 +110,7 @@ The presentation will provide a brief overview of the COPIM project & consortium
 
 ## Schedule
 
-17 Nov. 2021, 3-5pm CET
+17 Nov. 2021, 3-6pm CET
 
 * 3.00 pm - Session introduction
 * 3.10 pm - Introduction by workshop attendies and comment on question about what type of publishing workflows of interest, with options to pick from provided. (depending on numbers)
