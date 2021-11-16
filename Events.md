@@ -1,5 +1,7 @@
 # Next Generation Books: Mapping Workflows and Tool Sets
 
+Contact: Simon Worthington@tib.eu @mrchristian99
+
 Presentation workshop, ideation, and workflow mapping
 
 \#NextGenBooks \#4CultureCommunityPlenary
@@ -114,8 +116,8 @@ The presentation will provide a brief overview of the COPIM project & consortium
 
 * 3.00 pm - Session introduction
 * 3.10 pm - Introduction by workshop attendies and comment on question about what type of publishing workflows of interest, with options to pick from provided. (depending on numbers)
-* 3.20 pm - Short presentations 10 minutes each
+* 3.20 pm - **Workflow Presentations** - Short presentations 10 minutes each
 * 4.00 pm - Break 10 minutes
-* 4.10 pm - 50 minute discussion on the presented workflows. Presenters ask to share key points of concern in their worklflows: successes, challenges, pain points, tools, etc. Discussion would use Miro whiteboards to map each workflow. Participants invite to relate their workflow questions.
+* 4.10 pm - **Workflow Discussion** 50 minute discussion on the presented workflows. Presenters ask to share key points of concern in their worklflows: successes, challenges, pain points, tools, etc. Discussion would use Miro whiteboards to map each workflow. Participants invite to relate their workflow questions.
 * 5.00 pm - Break 10 minutes 
-* 5.10 pm - 30 minutes discussion on compiling questions, challenges, and successes for the purpose of sharing with the wider community for the purpose of helping move open cultural publishing forwards and giving assistance to the presenters work. This will use a Miro whiteboard and the team will follow up on the workshop to produce material on the workflows for further consultation.
+* 5.10 pm - **Workflow Outcomes** 30 minutes discussion on compiling questions, challenges, and successes for the purpose of sharing with the wider community for the purpose of helping move open cultural publishing forwards and giving assistance to the presenters work. This will use a Miro whiteboard and the team will follow up on the workshop to produce material on the workflows for further consultation.
