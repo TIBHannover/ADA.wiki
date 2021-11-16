@@ -115,7 +115,7 @@ The presentation will provide a brief overview of the COPIM project & consortium
 17 Nov. 2021, 3-6pm CET
 
 * 3.00 pm - Session introduction
-* 3.10 pm - Introduction by workshop attendies and comment on question about what type of publishing workflows of interest, with options to pick from provided. (depending on numbers)
+* 3.10 pm - Introduction by workshop attendees and comment on question about what type of publishing workflows of interest, with options to pick from provided. (depending on numbers)
 * 3.20 pm - **Workflow Presentations** - Short presentations 10 minutes each
 * 4.00 pm - Break 10 minutes
 * 4.10 pm - **Workflow Discussion** 50 minute discussion on the presented workflows. Presenters ask to share key points of concern in their worklflows: successes, challenges, pain points, tools, etc. Discussion would use Miro whiteboards to map each workflow. Participants invite to relate their workflow questions.
