@@ -101,9 +101,7 @@ Custom assemblages into codices of prints and/or drawings — be they early mode
 
 Such compilations fell out of fashion more than a century ago, and most of the great print albums have been disassembled. But enough examples survive to give us a first-hand experience of this tradition. Modern cataloging systems effectively have no place for such works-within-works, which are consequently undervalued and little understood. 
 
-### Tobias Steiner, COPIM
-
-[COPIM](https://copim.ac.uk/) (Community-led Open Publication Infrastructures for Monographs) - UK, International.
+### Tobias Steiner, Community-led Open Publication Infrastructures for Monographs ([COPIM](https://copim.ac.uk/)) - UK, International.
 
 **Bio:** Tobias ([@cmplxtv_studies](https://twitter.com/cmplxtv_studies)) has a background in Cultural Media Studies and has worked on a variety of projects and initiatives in the fields of open source, open education, and open science over the past ten years. In 2020, he joined the COPIM project (short for "Community-led Open Publication Infrastructures for Monographs") as a project manager.
 
